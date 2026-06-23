@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "LSS4 Bodenerosion – Code & Hilfestellung"
+type: software
+version: "1.0"
+date-released: 2026-06-08
+authors:
+  - given-names: Markus
+    family-names: Möller
+    email: markus.moeller@julius-kuehn.de
+    orcid: "https://orcid.org/0000-0002-1918-7747"
+    affiliation: "Julius Kühn-Institut (JKI) – Federal Research Centre for Cultivated Plants, Department of Digitalisation and Artificial Intelligence, Research Data working group"
+license: MIT
+keywords:
+  - soil erosion
+  - ABAG
+  - DIN 19708
+  - R
+  - SAGA-GIS
+  - teaching
+# repository-code: "https://codeberg.org/<user>/LSS4_Code"   # add when published

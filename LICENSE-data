@@ -1,0 +1,110 @@
+================================================================================
+Data Usage Terms for the LSS4_Code INPUT/ Geodata
+SPDX-License-Identifier: LicenseRef-LSS4-CourseUse-Only
+================================================================================
+
+Scope
+-----
+These terms apply EXCLUSIVELY to the files contained in the INPUT/ directory of
+this repository (collectively: "the Data"). They do NOT apply to the source
+code (Helper.R; MIT-licensed, see LICENSE) or to the documentation, figures,
+and result interpretations (CC BY 4.0, see LICENSE-docs).
+
+The Data comprises derived layers prepared for the teaching exercise
+"Land System Science 4 — Bodenerosion" (LSS4), study area Könnern. Original
+source ownership rests with the respective data providers (see the
+"Underlying data providers" section below).
+
+
+Permitted use
+-------------
+Subject to attribution (see below) and to compliance with the obligations of
+the underlying data providers, you may:
+
+  (a) USE the Data within the LSS4 teaching exercise to which this repository
+      belongs, and within other non-commercial teaching, learning, and
+      personal-study contexts (lectures, seminars, theses, exercises,
+      self-study).
+
+  (b) MODIFY and ANALYSE the Data for those purposes, including running the
+      provided Helper.R script and producing the OUTPUT/ rasters and
+      summary statistics.
+
+  (c) SHARE Data-derived RESULTS (figures, maps, summary statistics, written
+      interpretation) under CC BY 4.0, provided you cite this dataset and the
+      underlying providers (see "Attribution" below).
+
+
+Restrictions
+------------
+You may NOT:
+
+  (1) REDISTRIBUTE the Data, in whole or in substantial part, outside the
+      teaching/learning contexts described under (a) above — for example,
+      you may not re-host the raw shapefiles or rasters in another
+      repository, dataset, product, or service intended for general use.
+
+  (2) USE the Data in a COMMERCIAL product, service, or consultancy
+      deliverable.
+
+  (3) USE the Data, or any derivative thereof, in a way that VIOLATES the
+      original terms of the underlying data providers (see below).
+
+  (4) REMOVE OR ALTER attribution or provenance information accompanying
+      the Data.
+
+
+Attribution
+-----------
+When using the Data or results derived from it, please cite this repository
+via CITATION.cff or via its Zenodo DOI (assigned upon first release).
+Suggested form:
+
+  Möller, M. (2026). LSS4 Bodenerosion — Code und Hilfestellung zur Übung
+  Bodenerosion (ABAG, DIN 19708) am Beispiel Könnern (Version 1.0.0)
+  [Software and teaching dataset]. Julius Kühn-Institut.
+  https://doi.org/<ZENODO_DOI_AFTER_FIRST_RELEASE>
+
+In addition, cite the underlying providers (see next section) as required by
+their own terms.
+
+
+Underlying data providers
+-------------------------
+The Data in INPUT/ has been derived from publicly available source datasets.
+Use of the Data does NOT release you from the obligations of the original
+providers. Please consult INPUT/readme.md for the per-file provenance, and
+adhere to the terms of the original providers, which include — depending on
+the file —:
+
+  * Federal Institute for Geosciences and Natural Resources (BGR) —
+    Bodenübersichtskarte VBK50 / soil map products.
+  * State Office for Geology and Mining of Saxony-Anhalt (LAGB / LLG) —
+    Bodenschätzung.
+  * Federal Agency for Cartography and Geodesy (BKG) — Digital Elevation
+    Model (DGM).
+  * State agriculture authorities — Feldblock / LPIS layers
+    (Land Parcel Identification System under InVeKoS / IACS).
+  * German Weather Service (DWD) and Auerswald et al. (2019) — Rain
+    erosivity (R-Faktor) from RADKLIM-based products
+    (https://doi.org/10.5194/hess-23-1819-2019).
+
+
+No warranty
+-----------
+THE DATA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+THE AUTHOR OR THE UNDERLYING DATA PROVIDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH USE OF
+THE DATA.
+
+
+Contact
+-------
+Markus Möller — Julius Kühn-Institut (JKI), Fachinstitut für Digitalisierung
+und Künstliche Intelligenz, Kleinmachnow, Germany.
+ORCID: https://orcid.org/0000-0002-1918-7747
+
+If you would like to use the Data outside the permitted scope above, please
+contact the author to discuss whether a separate agreement is possible.

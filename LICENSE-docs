@@ -1,0 +1,18 @@
+Documentation & results license — CC BY 4.0
+
+The documentation and results in this repository (e.g. README.md, the task
+description PDF, figures/plots, and the written interpretation) are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+
+Recommended attribution:
+  "LSS4 Bodenerosion – Code & Hilfestellung" © 2026 Markus Möller,
+  Julius Kühn-Institut (JKI), licensed under CC BY 4.0.
+
+Scope — this repository uses separate licenses for separate components:
+  * Source code (Helper.R) ......... MIT License (see LICENSE)
+  * Documentation & results ........ CC BY 4.0 (this file)
+  * Input data (INPUT/) ............ NOT openly licensed. Course-internal use
+                                     only, no redistribution; the terms of the
+                                     original data providers apply (see README.md).
