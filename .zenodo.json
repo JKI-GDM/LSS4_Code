@@ -1,0 +1,56 @@
+{
+  "title": "LSS4 Bodenerosion — Code und Hilfestellung zur Übung Bodenerosion (ABAG, DIN 19708) am Beispiel Könnern",
+  "version": "1.0.0",
+  "publication_date": "2026-06-21",
+  "upload_type": "software",
+  "description": "<p>Lehr- und Übungsmaterialien für die Master-Veranstaltung <strong>Land System Science 4 (LSS4) — Bodenerosion</strong>. Das Repositorium enthält ein konsolidiertes R-Hilfestellungs-Skript (<code>Helper.R</code>), das den potenziellen Bodenabtrag durch Wasser nach der <strong>ABAG</strong> (Allgemeine Bodenabtragsgleichung, DIN 19708) für das Untersuchungsgebiet Könnern berechnet:</p><p><code>A = R · K · LS &nbsp; [t / (ha · a)]</code></p><p>Im Mittelpunkt steht die Sensitivität gegenüber den Eingangsdaten in einem 2×2-Design:</p><ul><li><strong>K-Faktor</strong> aus zwei Bodenquellen — VBK50 vs. Bodenschätzung,</li><li><strong>LS-Faktor</strong> in zwei Varianten — freie Hanglänge vs. Feldblock-Begrenzung.</li></ul><p>Das Skript demonstriert zwei technisch anspruchsvolle Bausteine: die <strong>Kopplung von R und SAGA-GIS</strong> via <code>Rsagacmd</code> zur LS-Faktor-Berechnung sowie eine <strong>Random-Forest-basierte Variable-Importance-Analyse</strong> (<code>caret</code> / <code>ranger</code>). Zusätzlich enthalten sind die Aufgabenstellung der Übung und ein Leitfaden zur FAIRen Code-Publikation (Codeberg → GitHub → Zenodo).</p><p><strong>Lizenzen und Datennutzung:</strong></p><ul><li><strong>Code</strong> (<code>Helper.R</code>): MIT.</li><li><strong>Dokumentation und Ergebnisse</strong> (README, Aufgabenstellung, Plots, Interpretation): CC BY 4.0.</li><li><strong>Eingangsdaten</strong> (<code>INPUT/</code>): mitveröffentlicht unter einer eigenen Nutzungsbedingung <em>LicenseRef-LSS4-CourseUse-Only</em> — Nutzung ausschließlich im Rahmen der Lehrveranstaltung LSS4 sowie für nicht-kommerzielle Lehr- und Lernkontexte. <strong>Keine Weiterverbreitung außerhalb dieses Kontextes.</strong> Es gelten zusätzlich die Bedingungen der ursprünglichen Datengeber (siehe <code>INPUT/LICENSE-data</code>).</li></ul><p>Erst-Veröffentlichung (v1.0.0).</p>",
+  "creators": [
+    {
+      "name": "Möller, Markus",
+      "affiliation": "Julius Kühn-Institut (JKI), Fachinstitut für Digitalisierung und Künstliche Intelligenz, Kleinmachnow, Germany",
+      "orcid": "0000-0002-1918-7747"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "deu",
+  "keywords": [
+    "soil erosion",
+    "ABAG",
+    "USLE",
+    "DIN 19708",
+    "K-factor",
+    "LS-factor",
+    "SAGA-GIS",
+    "Rsagacmd",
+    "random forest",
+    "variable importance",
+    "Könnern",
+    "teaching materials",
+    "Master's course",
+    "Land System Science",
+    "FAIR research software",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18743008",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5194/hess-23-1819-2019",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://codeberg.org/MarkusMoeller/LSS4_Code",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Released via the Codeberg → GitHub → Zenodo bridge. Codeberg is the canonical development location; the GitHub mirror at JKI-GDM/LSS4_Code exists only to satisfy Zenodo's GitHub release integration. NOTE ON DATA: Input geodata in INPUT/ is included with this release for course reproducibility but carries a custom usage restriction (LicenseRef-LSS4-CourseUse-Only): use is limited to the LSS4 teaching context and other non-commercial teaching/learning settings; redistribution outside this context is not permitted. See INPUT/LICENSE-data for the full text."
+}

@@ -1,0 +1,19 @@
+# --- Input data: course-internal only, do NOT publish ---------------------
+# Keep the data documentation, exclude the actual data files.
+INPUT/*
+!INPUT/readme.md
+
+# --- Generated results ----------------------------------------------------
+OUTPUT/
+
+# --- R / RStudio ----------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.bak
+
+# --- OS / editor cruft ----------------------------------------------------
+.DS_Store
+Thumbs.db
+*~
